@@ -9,7 +9,7 @@ root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--output", type=Path)
 args = parser.parse_args()
-version = json.loads((root / "plugin.json").read_text())["version"]
+version = json.loads((root / "plugin.json").read_text(encoding="utf-8"))["version"]
 output = args.output or root / "dist" / f"anti-defensive-writing-{version}.zip"
 output.parent.mkdir(parents=True, exist_ok=True)
 files = [root / p for p in ("plugin.json", ".codex-plugin/plugin.json", "LICENSE", "PRIVACY.md")]

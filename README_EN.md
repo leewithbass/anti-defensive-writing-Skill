@@ -14,7 +14,7 @@
 Publisher: **Adkid-Zephyr**. This repository includes Chinese and English skills. A repository-installed plugin is separate from a published listing in the official plugin directory.
 
 ```bash
-codex plugin marketplace add Adkid-Zephyr/anti-defensive-writing-Skill
+codex plugin marketplace add leewithbass/anti-defensive-writing-Skill
 codex plugin add anti-defensive-writing@adkid-zephyr-writing
 ```
 
@@ -31,24 +31,24 @@ This is **defensive writing**.
 The antidote is one principle:
 
 > **A paper is a press conference, not a project summary.**
-> A press conference says exactly one thing: your strongest advantage.
+> A press conference leads with the strongest supported contribution.
 
-Never set a contest you cannot win. Never say you lost. Experiments are tools of argument, not a warehouse of results. Persuasion comes from tight claim-evidence alignment, not from the number of comparisons.
+Lead with the strongest supported contribution. Report key comparisons, unfavorable results, and material limitations in factual language. Keep claims within the scope of the evidence.
 
 ## Before / After
 
 | | Defensive writing | Press-release principle |
 |---|---|---|
-| Weakness framing | Although our method improves accuracy on two in-domain datasets, we must acknowledge that cross-domain generalization has not been tested, so these results should be interpreted cautiously. | Our method improves accuracy on two in-domain datasets; cross-domain generalization has not been evaluated. |
+| Weakness framing | Although our method improves accuracy on two in-domain datasets, we must acknowledge that cross-domain generalization has not been tested, so these results should be interpreted cautiously. | Our method improves accuracy on two in-domain datasets. Cross-domain generalization has not been evaluated. |
 | Structure | We first tried A, then B, and finally chose C | Problem X matters, existing methods lack Y, we propose Z, evidence follows |
-| Experiments | An appendix-style pile of results | Every experiment carries one argumentative duty |
-| Conclusion | Sudden self-negation in the final paragraph | Reinforces the takeaway only |
+| Experiments | An appendix-style pile of results | Each analysis answers a research question |
+| Conclusion | Sudden self-negation in the final paragraph | Summarizes the main finding within the scope of the evidence |
 
 ## Quick start
 
 ### Option 1: Copy the prompt (works with any AI)
 
-Copy [`prompts/quick-prompt-en.txt`](prompts/quick-prompt-en.txt) ([中文](prompts/精简版提示词.txt)) and paste it at the start of your AI conversation, then send your paper draft. ~400 words, zero setup.
+Copy [`prompts/quick-prompt-en.txt`](prompts/quick-prompt-en.txt) ([中文](prompts/精简版提示词.txt)) and paste it at the start of your AI conversation, then send your paper draft.
 
 ### Option 2: Install the Skill (Claude Code / Cursor / other agent tools)
 
@@ -64,14 +64,11 @@ cp -r skills/anti-defensive-writing ~/.claude/skills/
 
 Then just ask "polish this paragraph" or "revise my abstract" — the agent applies the press-release principle automatically.
 
-## The 12 rules at a glance
+## Core rules
 
-- **Narrative**: organize around strengths only · no work-report chronology · never set a contest you can't win · state advantages explicitly · limit comparison scope · allow full story restructuring
-- **Language**: ban self-weakening phrases · never say you lost · never turn a local observation into a verdict on the whole method
-- **Experiments**: every experiment needs an argumentative duty
-- **Structure**: abstract & intro = press-conference opening · conclusion only reinforces the takeaway
+Organize results around the research question, remove gratuitous self-criticism, and keep qualifications that affect interpretation. Distinguish prespecified and exploratory analyses. Make targeted edits when polishing and restructure when requested.
 
-Full rules and decision flow in [SKILL.md](skills/anti-defensive-writing-en/SKILL.md).
+See the [English Skill](skills/anti-defensive-writing-en/SKILL.md) for details.
 
 ## Repository structure
 
